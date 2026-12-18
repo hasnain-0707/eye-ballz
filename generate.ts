@@ -12,7 +12,7 @@ import {
 import pAll from 'p-all';
 import { photos } from './photos.ts';
 
-const activePhoto = photos.weshandsome;
+const activePhoto = photos.hasnain;
 
 const {steps, PREFIX, X_STEPS, Y_STEPS} = generateSteps({
   X_STEPS: activePhoto.X_STEPS,
