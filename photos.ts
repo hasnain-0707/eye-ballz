@@ -1,6 +1,12 @@
 // this is just a list of generated items so I can reference them
 
 export const photos = {
+  hasnain: {
+    filename: 'photos/hasnain.jpg',
+    PREFIX: 'hasnain',
+    X_STEPS: 20,
+    Y_STEPS: 18,
+  },
   wes: {
     filename: 'photos/wes-straight-on.jpg',
     PREFIX: 'wes-big',
